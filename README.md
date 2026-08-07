@@ -88,7 +88,7 @@ python tools/train.py local_configs/segformer/B1/segformer.b1.512x512.ade.160k.p
 Here is a demo script to test a single image. More details refer to [MMSegmentation's Doc](https://mmsegmentation.readthedocs.io/en/latest/get_started.html).
 
 ```shell
-python demo/image_demo.py ${IMAGE_FILE} ${CONFIG_FILE} ${CHECKPOINT_FILE} [--device ${DEVICE_NAME}] [--palette-thr ${PALETTE}]
+python demo/image_demo.py ${IMAGE_FILE} ${CONFIG_FILE} ${CHECKPOINT_FILE} [--device ${DEVICE_NAME}] [--palette ${PALETTE}]
 ```
 
 Example: visualize ```SegFormer-B1``` on ```CityScapes```: 
